@@ -61,11 +61,11 @@ export default function Chatbot() {
     if (q.includes('labvault') || q.includes('medical') || q.includes('ocr'))
       return "LabVault is an AI-powered medical report analyser. It uses a 3-tier OCR pipeline (Gemini Vision → PDF parsing → Tesseract fallback) achieving >95% accuracy. Live at lab-vault-webapp.vercel.app!";
     if (q.includes('spendnest') || q.includes('finance') || q.includes('fintech'))
-      return "SpendNest is a FinTech platform for freelancers — CSV bank statement ingestion, auto-categorisation, and a dual ledger for tax vs spendable funds. Live at spend-nest-131.vercel.app!";
+      return "SpendNest is a FinTech platform for freelancers — CSV bank statement ingestion, auto-categorisation, and a dual ledger for tax vs spendable funds. Live at spend-nest-131t.vercel.app!";
     if (q.includes('contact') || q.includes('email') || q.includes('hire'))
       return "You can reach Diya at diya.wadhwa24@gmail.com, or connect on LinkedIn at linkedin.com/in/diyawadhwa. She's currently open to SDE opportunities!";
     if (q.includes('experience') || q.includes('intern') || q.includes('work'))
-      return "Diya is currently a MERN Stack Intern at Ubique Technology (Remote) and a Web Developer at Acropolis Blockchain Club. She was also a GirlScript Summer of Code contributor.";
+      return "Diya completed a MERN Stack Internship at Ultimez Technology Pvt. Ltd. (Remote, April–May 2026), building an interactive e-commerce product configurator.";
     if (q.includes('education') || q.includes('college') || q.includes('university'))
       return "Diya is pursuing B.Tech in Computer Science at Acropolis Institute of Technology & Research, Indore (2023-2027, CGPA 8.1).";
     if (q.includes('leetcode') || q.includes('dsa') || q.includes('algorithm'))
