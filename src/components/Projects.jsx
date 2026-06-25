@@ -23,9 +23,20 @@ const PROJECTS = [
     github: 'https://github.com/diyaaw/SpendNest',
     live: 'https://spend-nest-131t.vercel.app/',
   },
+  {
+    id: 3,
+    title: 'Termify — AI Legal Document Analyzer',
+    category: 'AI/Legal',
+    icon: '⚖️',
+    description:
+      'AI-powered legal document analyzer that demystifies complex legal jargon and delivers plain-English summaries. Leverages Supabase for auth and persistent document storage, letting users upload, analyze, and revisit contracts, terms of service, and policies — making legal literacy accessible to everyone.',
+    tech: ['React', 'Vite', 'TypeScript', 'Tailwind CSS', 'shadcn-ui', 'Supabase'],
+    github: 'https://github.com/diyaaw/Termify',
+    live: 'https://termify-nv2sp13ae-diya-wadhwas-projects.vercel.app/',
+  },
 ];
 
-const FILTERS = ['All', 'Full-Stack', 'AI/ML'];
+const FILTERS = ['All', 'Full-Stack', 'AI/ML', 'AI/Legal'];
 
 export default function Projects() {
   const [filter, setFilter] = useState('All');
