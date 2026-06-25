@@ -95,7 +95,7 @@ export default function Resume({ onNavigate }) {
             </div>
             <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>
               <a
-                href="https://drive.google.com/file/d/12YE5ZAg6YbZ3e2NgsCefMdPTgl8f4E7Q/view"
+                href="https://drive.google.com/file/d/1NwK7dxu5-TmiIlRTZKA2hUMUQ3tuvcWb/view?usp=sharing"
                 target="_blank"
                 rel="noreferrer"
                 className="btn-outline"
@@ -104,7 +104,7 @@ export default function Resume({ onNavigate }) {
                 View Resume ↗
               </a>
               <a
-                href="https://drive.google.com/uc?export=download&id=12YE5ZAg6YbZ3e2NgsCefMdPTgl8f4E7Q"
+                href="https://drive.google.com/uc?export=download&id=1NwK7dxu5-TmiIlRTZKA2hUMUQ3tuvcWb"
                 target="_blank"
                 rel="noreferrer"
                 className="btn-primary"

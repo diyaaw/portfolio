@@ -223,6 +223,31 @@ body {
   transform: translateY(-2px);
 }
 
+.leetcode-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.8rem 1.4rem;
+  background: transparent;
+  color: #FFA116;
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  border: 2px solid #FFA116;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  font-family: 'Fira Code', monospace;
+  text-decoration: none;
+}
+
+.leetcode-btn:hover {
+  background: rgba(255, 161, 22, 0.1);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 161, 22, 0.25);
+  color: #FFA116;
+}
+
 /* Section Heading */
 .section-heading {
   font-size: 1.8rem;
